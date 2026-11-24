@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" 
+    content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+
+    <title>Document</title>
+
+<style>
+    *{
+        box-sizing: border-box;
+    }
+
+    .titulo{
+        background-color: purple;
+    }
+
+    section#secciones article{
+        height: 200px;
+    }
+
+    article.flex-basis{
+        flex-basis: 19%;
+        height: 250px;
+    }
+
+</style>
+
+</head>
+<body class="d-flex flex-column vh-100">
+
+    <header class="row d-flex justify-content-center align-items-center p-4 border border-2 border-white bg-success fw-bold text-white">
+        HEADER
+    </header>
+
+    <section class="row d-flex h-100">
+
+    <aside class="bg-danger col-3 col-sm-3 d-flex justify-content-center align-items-center p-4 border border-1 border-white bg-success fw-bold text-white">
+        ASIDE
+    </aside>
+
+    <main class="col-12 col-sm-9">
+        <div class=" col-12 d-flex justify-content-center align-items-center p-4 border border-2 border-white  titulo fw-bold text-white">TITULO
+
+        </div>
+
+        <section id="secciones" class="row gx-0">
+
+            <article class="col-6 d-flex justify-content-center align-items-center p-4 border border-2 border-white  bg-danger-subtle fw-bold text-white">SECCION 1</article>
+            <article class="col-6 d-flex justify-content-center align-items-center p-4 border border-2 border-white  bg-danger-subtle fw-bold text-white">SECCION 2</article>
+        </section>
+        <section class="row d-flex flex-row bg-light gap-1 ">
+
+        <article class="flex-basis bg-primary">Articulo 1</article>
+        <article class="flex-basis bg-primary">Articulo 2</article>
+        <article class="flex-basis bg-primary">Articulo 3</article>
+        <article class="flex-basis bg-primary">Articulo 4</article>
+        <article class="flex-basis bg-primary">Articulo 5</article>
+        <article class="flex-basis bg-primary">Articulo 6</article>
+        <article class="flex-basis bg-primary">Articulo 7</article>
+        <article class="flex-basis bg-primary">Articulo 8</article>
+        <article class="flex-basis bg-primary">Articulo 9</article>
+        <article class="flex-basis bg-primary">Articulo 10</article>
+    </section>
+
+
+    </main>
+    
+
+    <footer class="bg-success p-4 d-flex justify-content-center align-items-center p-4 border border-1 border-white bg-success fw-bold text-white">
+        FOOTER
+    </footer>
+</body>
+</html>

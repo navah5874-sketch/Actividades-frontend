@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+    <style>
+    .hero-image {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("./principal.jpg");
+    height: 300px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    }
+
+    .hero-text {
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    }
+
+    .hero-text button {
+    border: none;
+    outline: 0;
+    display: inline-block;
+    padding: 10px 25px;
+    color: black;
+    background-color: #ddd;
+    text-align: center;
+    cursor: pointer;
+    }
+
+    .hero-text button:hover {
+    background-color: #555;
+    color: white;
+    }
+</style>
+    </style>
+</head>
+<body class="h-100 m-0">
+
+
+
+
+
+
+<div class="container text-center bg-primary-subtle p-4">
+
+    <!-- Titulo -->
+    <div class="row mb-2">
+        <div class="col-12 bg-light">
+        <h1 class="fs-2">Tienda <span class="text-primary">Muebles</span></h1>
+        </div>
+    </div>
+    <div class="row mb-2">
+
+
+    <!-- Barra de navegacion -->        
+    <nav class="navbar navbar-expand-lg bg-primary">
+    <div class="container-fluid">
+        <a class=" text-white" href="#">Navbar</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+            <a class="nav-link active text-white" aria-current="page" href="#">Inicio</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link text-white" href="#">Nosotros</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link text-white">Tienda</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link text-white">Blog</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link text-white">Galeria</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link text-white">Contacto</a>
+            </li>
+        </ul>
+        <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Search"/>
+            <button class="btn btn-outline-light" type="submit">Search</button>
+        </form>
+        </div>
+    </div>
+    </nav>
+    </div>
+
+    <!-- Hero image -->
+        <div class="row">
+        <div class="hero-image">
+        <div class="hero-text">
+        <h1 style="font-size:50px">Tienda en linea con Boostrap<h1>
+        <button>Hire me</button>
+        </div>
+        </div>
+        </div>
+
+        <div class="row my-4 "></div>
+
+        <h2 >Nuestros Productos</h2>
+        
+        <!-- Primer producto -->
+        
+        <div class="row gx-0 mb-5">
+
+            <div class="col-12 col-xs-12 col-sm-6 "><img class="w-100 h-100" src="producto1.jpg" alt=""></div>
+
+            <div class="col-12 col-xs-12 col-sm-6 d-flex flex-column justify-content-center bg-primary text-white p-5">
+                <h3 class="text-white">Proudcto 1</h3>
+                <p >Lorem, ipsum dolor sit amet consectetur adipisicing elit. Temporibus corrupti, fugit qui unde hic possimus. Possimus exercitationem minima cupiditate quaerat? Possimus cum, doloribus labore suscipit eum ut voluptatum nostrum perferendis.</p>
+
+                <span class="fs-2">$1000</span>
+
+                <button class="bg-success w-auto mx-auto px-3 py-1">Agregar al carrito</button>
+            </div>
+
+        </div>
+
+
+        <!-- Segunda fila (2 prodcutos) -->
+        <section class="container mb-5">
+            <div class="row">
+
+                <article class="col-6">
+                    <img class="w-100" src= "./producto2.jpg" alt="">
+            <class class="col-12 col-xs-12 col-sm-12 d-flex flex-column justify-content-center bg-primary text-white p-5">
+                <h3 class="text-white">Proudcto 2</h3>
+                <p >Lorem, ipsum dolor sit amet consectetur adipisicing elit. Temporibus corrupti, fugit qui unde hic possimus. Possimus exercitationem minima cupiditate quaerat? Possimus cum, doloribus labore suscipit eum ut voluptatum nostrum perferendis.</p>
+                <span class="fs-2">$1000</span>
+                <button class="bg-success w-auto mx-auto px-3 py-1">Agregar al carrito</button>
+        </class>
+        </article>
+        
+        
+        
+        <!-- Tercer Producto -->
+        <article class="col-6">
+                    <img class="w-100" src= "./producto3.jpg" alt="">
+                    
+            <div class="col-12 col-xs-12 col-sm-12 d-flex flex-column justify-content-center bg-primary text-white p-5">
+                <h3 class="text-white">Proudcto 3</h3>
+                <p >Lorem, ipsum dolor sit amet consectetur adipisicing elit. Temporibus corrupti, fugit qui unde hic possimus. Possimus exercitationem minima cupiditate quaerat? Possimus cum, doloribus labore suscipit eum ut voluptatum nostrum perferendis.</p>
+
+                <span class="fs-2">$1000</span>
+
+                <button class="bg-success w-auto mx-auto px-3 py-1">Agregar al carrito</button>
+            </div>
+        
+        </article>
+
+        </div>
+        </section>
+            
+        
+        
+        <!-- Tercer fila (3 prodcutos) -->
+        <section class="container mb-5">
+        <div class="row">
+        
+        <article class="col-4">
+        <img class="w-100" src= "./producto4.jpg" alt="">
+        <div class="col-12 col-xs-12 col-sm-12 d-flex flex-column justify-content-center bg-primary text-white p-5">
+        <h3 class="text-white">Proudcto 4</h3>
+        <p >Lorem, ipsum dolor sit amet consectetur adipisicing elit. Temporibus corrupti, fugit qui unde hic possimus. Possimus exercitationem minima cupiditate quaerat? Possimus cum, doloribus labore suscipit eum ut voluptatum nostrum perferendis.</p>
+        <span class="fs-2">$1000</span>
+        <button class="bg-success w-auto mx-auto px-3 py-1">Agregar al carrito</button>
+        </div>
+        </article>
+        <article class="col-4">
+        <img class="w-100" src= "./producto5.jpg" alt="">
+        <div class="col-12 col-xs-12 col-sm-12 d-flex flex-column justify-content-center bg-primary text-white p-5">
+        <h3 class="text-white">Proudcto 5</h3>
+        <p >Lorem, ipsum dolor sit amet consectetur adipisicing elit. Temporibus corrupti, fugit qui unde hic possimus. Possimus exercitationem minima cupiditate quaerat? Possimus cum, doloribus labore suscipit eum ut voluptatum nostrum perferendis.</p>
+        <span class="fs-2">$1000</span>
+        <button class="bg-success w-auto mx-auto px-3 py-1">Agregar al carrito</button>
+        </div>
+        </article>
+        <article class="col-4">
+        <img class="w-100" src= "./producto6.jpg" alt="">
+        <div class="col-12 col-xs-12 col-sm-12 d-flex flex-column justify-content-center bg-primary text-white p-5">
+        <h3 class="text-white">Proudcto 6</h3>
+        <p >Lorem, ipsum dolor sit amet consectetur adipisicing elit. Temporibus corrupti, fugit qui unde hic possimus. Possimus exercitationem minima cupiditate quaerat? Possimus cum, doloribus labore suscipit eum ut voluptatum nostrum perferendis.</p>
+        <span class="fs-2">$1000</span>
+        <button class="bg-success w-auto mx-auto px-3 py-1">Agregar al carrito</button>
+        </div>
+        </article>
+
+        </div>
+        </section>
+                
+
+
+                
+            </div>
+
+
+            
+        
+        
+
+
+
+
+
+
+
+  <div class="row bg-success p-4 mb-2">
+    <div class="col bg-danger">
+      Column
+    </div>
+    <div class="col bg-warning">
+      Column
+    </div>
+    <div class="col bg-secondary">
+      Column
+    </div>
+    </div>
+
+
+    
+  <div class="row bg-success p-4 mb-2 ">
+    <div class="col-3 bg-danger">
+      Column
+    </div>
+    <div class="col-6 bg-warning">
+      Column
+    </div>
+    <div class="col-3 bg-secondary">
+      Column
+    </div>
+    <div class="col-6 bg-primary-subtle">
+      Column
+    </div>
+
+  </div>
+</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>
+
