@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+<>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
@@ -40,8 +40,43 @@
     background-color: #555;
     color: white;
     }
+
+    .bounce{
+      transform: translateY(0,0);
+      transition-duration: .3s;
+      transition-timing-function: cubic-bezier(0.25, 0.1, 0.58, 1);
+    }
+    
+    .bounce:hover{
+      transform: translateY(-5px);
+    }
+
+    .escalado{
+      transition: transform .3s ease;
+    }
+
+    .escalado:hover{
+      transform: scale(1.1);
+    }
+
+    .rebote{
+      animation-name: rebote;
+      animation-duration: 1s;
+      animation-iteration-count: infinite;
+    }
+
+    @keyframes rebote{
+
+      50%{
+      transform: translateY(0);
+    }
+    
+    0%,
+    100%{
+      transform: translateY(3px);
+    }
+  }
 </style>
-    </style>
 </head>
 <body class="h-100 m-0">
 
@@ -114,9 +149,10 @@
         
         <!-- Primer producto -->
         
-        <div class="row gx-0 mb-5">
+        <div class="row gx-0 mb-5 bounce">
 
-            <div class="col-12 col-xs-12 col-sm-6 "><img class="w-100 h-100" src="producto1.jpg" alt=""></div>
+            <div class="col-12 col-xs-12 col-sm-6 overflow-hidden "><img class="w-100 h-100 escalado" src="producto1.jpg" alt="">
+            </div>
 
             <div class="col-12 col-xs-12 col-sm-6 d-flex flex-column justify-content-center bg-primary text-white p-5">
                 <h3 class="text-white">Proudcto 1</h3>
@@ -124,7 +160,7 @@
 
                 <span class="fs-2">$1000</span>
 
-                <button class="bg-success w-auto mx-auto px-3 py-1">Agregar al carrito</button>
+                <button class="bg-success w-auto mx-auto px-3 py-1 rebote">Agregar al carrito</button>
             </div>
 
         </div>
@@ -134,20 +170,20 @@
         <section class="container mb-5">
             <div class="row">
 
-                <article class="col-6">
-                    <img class="w-100" src= "./producto2.jpg" alt="">
+                <article class="col-6 bounce">
+              <div class="overflow-hidden"><img class="w-100 escalado" src= "./producto2.jpg" alt=""></div>
             <class class="col-12 col-xs-12 col-sm-12 d-flex flex-column justify-content-center bg-primary text-white p-5">
                 <h3 class="text-white">Proudcto 2</h3>
                 <p >Lorem, ipsum dolor sit amet consectetur adipisicing elit. Temporibus corrupti, fugit qui unde hic possimus. Possimus exercitationem minima cupiditate quaerat? Possimus cum, doloribus labore suscipit eum ut voluptatum nostrum perferendis.</p>
                 <span class="fs-2">$1000</span>
-                <button class="bg-success w-auto mx-auto px-3 py-1">Agregar al carrito</button>
+                <button class="bg-success w-auto mx-auto px-3 py-1 rebote">Agregar al carrito</button>
         </class>
         </article>
         
         
         
         <!-- Tercer Producto -->
-        <article class="col-6">
+        <article class="col-6 bounce">
                     <img class="w-100" src= "./producto3.jpg" alt="">
                     
             <div class="col-12 col-xs-12 col-sm-12 d-flex flex-column justify-content-center bg-primary text-white p-5">
@@ -156,7 +192,7 @@
 
                 <span class="fs-2">$1000</span>
 
-                <button class="bg-success w-auto mx-auto px-3 py-1">Agregar al carrito</button>
+                <button class="bg-success w-auto mx-auto px-3 py-1 rebote">Agregar al carrito</button>
             </div>
         
         </article>
@@ -170,31 +206,31 @@
         <section class="container mb-5">
         <div class="row">
         
-        <article class="col-4">
+        <article class="col-4 bounce">
         <img class="w-100" src= "./producto4.jpg" alt="">
         <div class="col-12 col-xs-12 col-sm-12 d-flex flex-column justify-content-center bg-primary text-white p-5">
         <h3 class="text-white">Proudcto 4</h3>
         <p >Lorem, ipsum dolor sit amet consectetur adipisicing elit. Temporibus corrupti, fugit qui unde hic possimus. Possimus exercitationem minima cupiditate quaerat? Possimus cum, doloribus labore suscipit eum ut voluptatum nostrum perferendis.</p>
         <span class="fs-2">$1000</span>
-        <button class="bg-success w-auto mx-auto px-3 py-1">Agregar al carrito</button>
+        <button class="bg-success w-auto mx-auto px-3 py-1 rebote">Agregar al carrito</button>
         </div>
         </article>
-        <article class="col-4">
+        <article class="col-4 bounce">
         <img class="w-100" src= "./producto5.jpg" alt="">
         <div class="col-12 col-xs-12 col-sm-12 d-flex flex-column justify-content-center bg-primary text-white p-5">
         <h3 class="text-white">Proudcto 5</h3>
         <p >Lorem, ipsum dolor sit amet consectetur adipisicing elit. Temporibus corrupti, fugit qui unde hic possimus. Possimus exercitationem minima cupiditate quaerat? Possimus cum, doloribus labore suscipit eum ut voluptatum nostrum perferendis.</p>
         <span class="fs-2">$1000</span>
-        <button class="bg-success w-auto mx-auto px-3 py-1">Agregar al carrito</button>
+        <button class="bg-success w-auto mx-auto px-3 py-1 rebote">Agregar al carrito</button>
         </div>
         </article>
-        <article class="col-4">
+        <article class="col-4 bounce">
         <img class="w-100" src= "./producto6.jpg" alt="">
         <div class="col-12 col-xs-12 col-sm-12 d-flex flex-column justify-content-center bg-primary text-white p-5">
         <h3 class="text-white">Proudcto 6</h3>
         <p >Lorem, ipsum dolor sit amet consectetur adipisicing elit. Temporibus corrupti, fugit qui unde hic possimus. Possimus exercitationem minima cupiditate quaerat? Possimus cum, doloribus labore suscipit eum ut voluptatum nostrum perferendis.</p>
         <span class="fs-2">$1000</span>
-        <button class="bg-success w-auto mx-auto px-3 py-1">Agregar al carrito</button>
+        <button class="bg-success w-auto mx-auto px-3 py-1 rebote">Agregar al carrito</button>
         </div>
         </article>
 
